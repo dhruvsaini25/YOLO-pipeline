@@ -1,0 +1,17 @@
+# Python env
+yolo_env/
+
+# datasets
+dataset/
+
+# training outputs
+runs/
+
+# model weights
+*.pt
+
+# python cache
+__pycache__/
+
+# misc
+*.log
